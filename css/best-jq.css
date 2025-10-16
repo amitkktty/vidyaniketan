@@ -1,0 +1,81 @@
+.p-4 {
+    padding: 1.5rem !important;
+    /* margin-bottom: -9px !important; */
+    margin-top: -36px !important;
+}
+
+
+
+
+.bold{
+	font-weight:bold !important;
+}
+.aff__cbse{
+    font-size: 20px !important;
+    position: absolute;
+    /*margin-top: 32px;*/
+    color: #29a14a;
+    text-decoration: underline;
+    font-weight: 800;
+    font-family: Exo,sans-serif;
+    left: 70px;
+    top: 28px;
+}
+.clt55{
+    /*background: #ddd;*/
+    background: #45a401d1;
+}
+.paynow{
+    padding: 0px;
+    background: #184391;
+    text-align: center;
+    width: 81px;
+    border-radius: 5px;
+}
+.affi__no{
+        font-size: 20px !important;
+    color: #fff !important;
+    text-decoration: underline;
+    font-weight: 700 !important;
+}
+.aff__cbsess{
+   font-size: 13px !important;
+    position: absolute;
+    /*margin-top: 51px;*/
+        margin-top: 31px;
+    color: #e67e3d;
+    /*left: 81px;*/
+    left: 100px;
+    font-family: Exo,sans-serif;
+}
+
+
+.img-resp{
+	max-width: 2rem;
+}
+
+.h2-d{
+	font-size: 24px;
+    text-decoration: underline;
+    color: red !important;
+}
+.dir-font{
+	font-family: 'Roboto';
+    color: #000 !important;
+}
+
+.own-text{
+	    font-size: 17px;
+    color: #000;
+    font-family: 'Muli';
+}
+.smate{
+	font-family: cursive;
+    font-size: 23px;
+    text-decoration: underline;
+    color: #3d5c05;
+    font-weight: 900;
+}
+
+
+
